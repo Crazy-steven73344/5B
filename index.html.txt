@@ -1,0 +1,73 @@
+<html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <title>Joc de Mate</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Confetti -->
+  <canvas id="confetti"></canvas>
+
+  <!-- Bara info sus -->
+  <div class="top-bar">
+    <div id="score-box">⭐ Scor: 0</div>
+    <div id="timer-box">⏱️ 00:00</div>
+  </div>
+
+  <div class="game-container">
+    <h1>🧮 Joc de Mate – Clasa a V-a</h1>
+
+    <div id="question-box">⏳ Așteptăm întrebările profesorului...</div>
+    <div id="dots"></div>
+
+    <div class="answer-row">
+      <input id="answer-input" maxlength="40" autocomplete="off" placeholder="Tastează răspunsul..." />
+      <button id="submit-btn" class="btn">✅ Submit</button>
+    </div>
+
+    <div id="feedback"></div>
+
+    <div class="actions">
+      <button id="skip-btn" class="btn">⏭️ Skip</button>
+      <button id="restart-btn" class="btn ghost" style="display:none;">🔄 Start set nou</button>
+    </div>
+
+    <!-- Spațiu pentru calcule -->
+    <div class="notebook">
+      <h2>📓 Spațiu pentru calcule</h2>
+      <textarea id="scratchpad" placeholder="Scrie aici calculele tale..."></textarea>
+    </div>
+  </div>
+
+  <!-- Buton profesor -->
+  <button id="teacher-btn" title="Panou profesor">🔑</button>
+
+  <!-- Panou profesor -->
+  <div id="teacher-panel">
+    <h2>⚙️ Panou Profesor</h2>
+    <section>
+      <h3>Întrebări</h3>
+      <div id="questions-list"></div>
+      <input type="text" id="new-question" placeholder="Întrebare nouă" />
+      <input type="text" id="new-answer" placeholder="Răspuns corect" />
+      <button id="add-question" class="btn small">➕ Adaugă întrebare</button>
+      <button id="clear-questions" class="btn small danger">🧹 Curăță setul</button>
+    </section>
+
+    <section>
+      <h3>Timer</h3>
+      <input type="number" id="set-timer" placeholder="Secunde (gol = cronometru)" />
+      <div class="row">
+        <button id="start-timer" class="btn small">▶️ Start</button>
+        <button id="stop-timer" class="btn small">⏸️ Stop</button>
+        <button id="reset-timer" class="btn small">🔄 Reset</button>
+      </div>
+    </section>
+
+    <button id="close-panel" class="btn close">❌ Închide</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
